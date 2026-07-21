@@ -80,6 +80,37 @@
           "pages": 423
         }
       ]
+    },
+    {
+      "name": "Bookstore4",
+      "location": "Albany",
+      "books": [],
+      "id": "KlNDncUKeKk"
+    },
+    {
+      "name": "Bookstore4",
+      "location": "Albany",
+      "books": [],
+      "id": "5o9UasLLe0w"
+    },
+    {
+      "name": "Bookstore4",
+      "location": "Albany",
+      "books": [],
+      "id": "NTZf4eyXzAE"
+    },
+    {
+      "name": "Bookstore4",
+      "location": "Albany",
+      "books": [],
+      "id": "gw7kzlZajgY"
+    },
+    {
+      "name": "Bookstore4",
+      "location": "Albany",
+      "books": [],
+      "id": "YGRE4D0Pqhs"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

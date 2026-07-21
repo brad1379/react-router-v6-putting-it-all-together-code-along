@@ -14,13 +14,14 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
-        <Route path="/bookstores" element={<BookstoreContainer />} />
+        <Route path="/bookstores" element={<BookstoreContainer />}>
           <Route path="" element={<BookstoreList/>} />
           <Route path="new" element={<BookstoreForm />}/>
           <Route path=":id" element={<BookstoreCard />}>
-            <Route path="books/new" element={BookForm}/>
-            <Route path="books/:bookId" element={BookCard} />
+            <Route path="books/new" element={<BookForm />}/>
+            <Route path="books/:bookId" element={<BookCard />} />
           </Route>
+        </Route>
       </Routes>
     </BrowserRouter>
   )
