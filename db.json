@@ -110,6 +110,38 @@
       "location": "Albany",
       "books": [],
       "id": "YGRE4D0Pqhs"
+    },
+    {
+      "name": "Bookstore 10",
+      "location": "sydney",
+      "books": [
+        {
+          "id": "817f3bc7-0869-40d4-bec2-79bb173fd806",
+          "title": "book",
+          "author": "book",
+          "pages": 10
+        }
+      ],
+      "id": "wW6An897TyE"
+    },
+    {
+      "name": "book",
+      "location": "book",
+      "books": [],
+      "id": "4prm2_nyrwo"
+    },
+    {
+      "name": "book",
+      "location": "book",
+      "books": [
+        {
+          "id": "f284bebe-cbe8-4c59-bd6d-43e531aac130",
+          "title": "book",
+          "author": "book",
+          "pages": 11
+        }
+      ],
+      "id": "aRuCfbXiRPo"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
